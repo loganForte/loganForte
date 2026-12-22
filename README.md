@@ -14,7 +14,7 @@
  
 ## Sobre mim
  
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas na FIAP**, com foco em **back-end Java**
+- 🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas pela FIAP**, com foco em **back-end Java**
 - 🚀 Comecei com **PHP** e arquitetura MVC no meu TCC e evoluí para **Java**, onde desenvolvo APIs REST com Spring Boot e autenticação com JWT
 - 🧩 Trabalho com arquitetura de microsserviços com **Spring Cloud** e **Docker**
 - ✅ Também pratico testes automatizados com **BDD** e pipelines de **CI/CD**
