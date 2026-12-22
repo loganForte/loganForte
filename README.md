@@ -14,11 +14,12 @@
  
 ## Sobre mim
  
-Sou estudante de **Análise e Desenvolvimento de Sistemas na FIAP**, com foco em **back-end Java**. Para mim, liberdade está ligada ao conhecimento, e a tecnologia me atrai pela quantidade de desafios e de formas de resolvê-los.
- 
-Comecei com PHP e arquitetura MVC no meu TCC e evoluí para Java, onde desenvolvo APIs REST com Spring Boot, autenticação com JWT e arquitetura de microsserviços com Spring Cloud e Docker. Também pratico testes automatizados com BDD e pipelines de CI/CD.
- 
-🎯 Busco uma oportunidade como **desenvolvedor Java júnior** para aprender, trabalhar em equipe e construir soluções que façam diferença.
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas na FIAP**, com foco em **back-end Java**
+- 🚀 Comecei com **PHP** e arquitetura MVC no meu TCC e evoluí para **Java**, onde desenvolvo APIs REST com Spring Boot e autenticação com JWT
+- 🧩 Trabalho com arquitetura de microsserviços com **Spring Cloud** e **Docker**
+- ✅ Também pratico testes automatizados com **BDD** e pipelines de **CI/CD**
+- 🎯 Busco uma oportunidade como **desenvolvedor Java júnior** para aprender, trabalhar em equipe e construir soluções que façam diferença
+- 💼 Atualmente, trabalho em **Gestão de Contas Estratégicas**, com experiência em relacionamento com clientes e performance
  
 ---
  
@@ -45,32 +46,5 @@ Comecei com PHP e arquitetura MVC no meu TCC e evoluí para Java, onde desenvolv
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
- 
----
- 
-## Projetos
- 
-### 🛒 [API E-commerce](https://github.com/loganForte/API-e-commerce)
-API REST com cerca de 20 endpoints (usuários, produtos, promoções, carrinho e pedidos), em arquitetura MVC.
-- Autenticação com **JWT** e **BCrypt**, com autorização por perfil (cliente e administrador).
-- Pagamento com **Stripe Checkout** e webhook com validação de assinatura.
-- Upload de imagens no **Cloudinary** e tratamento global de erros.
- 
-`Java 21` `Spring Boot` `Spring Data JPA` `MySQL` `JWT` `Stripe`
- 
-### 🧩 [Sistema de Microsserviços](https://github.com/loganForte/gerenciamento-de-residuos)
-Arquitetura com cinco serviços independentes, orquestrados com **Docker Compose** e integrados ao **Oracle XE**. Troquei a imagem oficial da Oracle por uma pública, para que qualquer pessoa consiga executar o projeto sem login em registry.
- 
-`Java` `Spring Boot` `Spring Cloud` `Docker Compose` `Oracle`
- 
-### ♻️ [Cidades ESG Inteligentes](https://github.com/loganForte/Reciclagem)
-API REST em .NET 8 com **pipeline CI/CD no GitHub Actions** (build, testes e deploy em staging e produção no Azure), containerizada com Docker e coberta por **testes BDD em Java com Cucumber**, incluindo validação de contrato com JSON Schema.
- 
-`.NET 8` `Docker` `GitHub Actions` `Azure` `Cucumber`
- 
-### 📚 [TCC — Sistema de Gerenciamento de Biblioteca](https://github.com/loganForte/TCC-gerenciador-biblioteca)
-Aplicação web em PHP com arquitetura MVC, CRUD completo, autenticação com bcrypt, middlewares de controle de acesso e roteador próprio.
- 
-`PHP` `MySQL` `Twig`
  
 ---
